@@ -1,4 +1,4 @@
-package com.burgaynet.imanmeter;
+package com.cisneros.imanmeter;
 
 import android.os.Bundle;
 import android.view.View;

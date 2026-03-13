@@ -1,4 +1,4 @@
-package com.burgaynet.imanmeter;
+package com.cisneros.imanmeter;
 import org.junit.Test;
 import static org.junit.Assert.*;
 public class ExampleUnitTest { @Test public void addition_isCorrect(){assertEquals(4,2+2);} }

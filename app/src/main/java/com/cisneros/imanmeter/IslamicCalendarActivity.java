@@ -1,4 +1,4 @@
-package com.burgaynet.imanmeter;
+package com.cisneros.imanmeter;
 
 import android.graphics.Typeface;
 import android.os.Bundle;

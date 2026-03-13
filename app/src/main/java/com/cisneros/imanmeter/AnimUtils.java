@@ -1,4 +1,4 @@
-package com.burgaynet.imanmeter;
+package com.cisneros.imanmeter;
 
 import android.app.Activity;
 import android.content.Intent;

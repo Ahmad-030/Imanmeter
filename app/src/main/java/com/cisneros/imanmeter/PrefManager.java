@@ -1,4 +1,4 @@
-package com.burgaynet.imanmeter;
+package com.cisneros.imanmeter;
 
 import android.content.Context;
 import android.content.SharedPreferences;
