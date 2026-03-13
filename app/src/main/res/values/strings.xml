@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ImanMeter</string>
+    <string name="tagline">Elevate Your Spiritual Journey</string>
+    <string name="subhanallah">سُبْحَانَ ٱللَّٰهِ</string>
+    <string name="alhamdulillah">ٱلْحَمْدُ لِلَّٰهِ</string>
+    <string name="allahuakbar">ٱللَّٰهُ أَكْبَرُ</string>
+    <string name="la_ilaha">لَآ إِلَٰهَ إِلَّا ٱللَّٰهُ</string>
+    <string name="astaghfirullah">أَسْتَغْفِرُ ٱللَّٰهَ</string>
+</resources>

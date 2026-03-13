@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center"
+    android:background="@drawable/splash_bg" android:padding="40dp">
+
+    <TextView android:id="@+id/tvSplashEmoji"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="☪" android:textSize="88sp" android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView android:id="@+id/tvSplashTitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="ImanMeter" android:textSize="42sp" android:textStyle="bold"
+        android:textColor="#FFFFFF" android:letterSpacing="0.04" android:gravity="center"/>
+
+    <View android:layout_width="80dp" android:layout_height="3dp"
+        android:background="#FFD700" android:layout_marginTop="14dp" android:layout_marginBottom="14dp"/>
+
+    <TextView android:id="@+id/tvSplashTagline"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Elevate Your Spiritual Journey"
+        android:textSize="15sp" android:textColor="#CCE8F5E9"
+        android:gravity="center" android:fontFamily="sans-serif-light"/>
+
+    <TextView android:id="@+id/tvSplashVersion"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="v2.0" android:textSize="11sp" android:textColor="#66FFFFFF"
+        android:layout_marginTop="40dp"/>
+</LinearLayout>

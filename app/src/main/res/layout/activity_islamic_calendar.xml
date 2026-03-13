@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/header_bg" android:orientation="vertical"
+        android:padding="24dp" android:paddingBottom="30dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+                android:text="←" android:textSize="22sp" android:textColor="#FFFFFF"
+                android:gravity="center" android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🗓️  Islamic Calendar" android:textSize="20sp"
+                android:textStyle="bold" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+        <!-- Hijri Date display -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="12dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/tvHijriDateBig"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="22sp" android:textStyle="bold" android:textColor="#FFD700"/>
+                <TextView android:id="@+id/tvGregorianDate"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="12sp" android:textColor="#CCE8F5E9" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:background="@drawable/pill_score" android:padding="10dp"
+                android:orientation="vertical" android:gravity="center">
+                <TextView android:id="@+id/tvHijriDay"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="24sp" android:textStyle="bold" android:textColor="#FFD700"
+                    android:gravity="center"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Hijri" android:textSize="10sp" android:textColor="#AAFFFFFF"
+                    android:gravity="center"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:padding="16dp" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Month navigation -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="16dp"
+                android:layout_marginBottom="14dp">
+                <Button android:id="@+id/btnPrevMonth"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:text="‹" android:textColor="@color/white" android:textSize="20sp"
+                    android:background="@drawable/btn_primary"
+                    android:insetTop="0dp" android:insetBottom="0dp"/>
+                <TextView android:id="@+id/tvMonthYear"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:gravity="center"
+                    android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                <Button android:id="@+id/btnNextMonth"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:text="›" android:textColor="@color/white" android:textSize="20sp"
+                    android:background="@drawable/btn_primary"
+                    android:insetTop="0dp" android:insetBottom="0dp"/>
+            </LinearLayout>
+
+            <!-- Day headers -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Sun" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Mon" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Tue" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Wed" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Thu" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_secondary"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Fri" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/gold"/>
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="Sat" android:gravity="center"
+                    android:textSize="12sp" android:textStyle="bold" android:textColor="@color/text_secondary"/>
+            </LinearLayout>
+
+            <!-- Calendar grid container -->
+            <LinearLayout android:id="@+id/llCalendarGrid"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:layout_marginBottom="14dp"/>
+
+            <!-- Islamic Events this month -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Islamic Events" android:textSize="16sp" android:textStyle="bold"
+                android:textColor="@color/primary" android:layout_marginBottom="10dp"/>
+
+            <LinearLayout android:id="@+id/llEvents"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/header_bg" android:orientation="vertical"
+        android:padding="24dp" android:paddingBottom="30dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+                android:text="←" android:textSize="22sp" android:textColor="#FFFFFF"
+                android:gravity="center" android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📿  Daily Sunnah" android:textSize="20sp" android:textStyle="bold"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Mark your Sunnah actions for today"
+            android:textSize="12sp" android:textColor="#CCE8F5E9"
+            android:layout_marginTop="4dp" android:layout_marginStart="40dp"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="20dp" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="vertical"
+                android:padding="20dp" android:layout_marginBottom="14dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="16dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Today's Sunnah Actions"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                    <TextView android:id="@+id/tvChecklistProgress"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0 / 6" android:textSize="18sp" android:textStyle="bold"
+                        android:textColor="@color/primary"/>
+                </LinearLayout>
+
+                <CheckBox android:id="@+id/cbMorningDhikr" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="🌄  Morning Dhikr"
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:buttonTint="@color/primary" android:layout_marginBottom="14dp" android:padding="4dp"/>
+                <CheckBox android:id="@+id/cbQuran" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="📖  Read Quran"
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:buttonTint="@color/primary" android:layout_marginBottom="14dp" android:padding="4dp"/>
+                <CheckBox android:id="@+id/cbSunnahPrayer" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="🕌  Sunnah Prayer"
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:buttonTint="@color/primary" android:layout_marginBottom="14dp" android:padding="4dp"/>
+                <CheckBox android:id="@+id/cbSmile" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="😊  Smile at Someone"
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:buttonTint="@color/primary" android:layout_marginBottom="14dp" android:padding="4dp"/>
+                <CheckBox android:id="@+id/cbCharity" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="💝  Give Charity"
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:buttonTint="@color/primary" android:layout_marginBottom="14dp" android:padding="4dp"/>
+                <CheckBox android:id="@+id/cbEveningDhikr" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="🌙  Evening Dhikr"
+                    android:textSize="15sp" android:textColor="@color/text_primary"
+                    android:buttonTint="@color/primary" android:padding="4dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="20dp">
+        <Button android:id="@+id/btnSaveSunnah" android:layout_width="match_parent"
+            android:layout_height="56dp" android:text="Save Sunnah"
+            android:textColor="@color/white" style="@style/PrimaryButton"/>
+    </LinearLayout>
+</LinearLayout>

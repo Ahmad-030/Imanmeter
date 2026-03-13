@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/header_bg" android:orientation="vertical"
+        android:padding="24dp" android:paddingBottom="30dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+                android:text="←" android:textSize="22sp" android:textColor="#FFFFFF"
+                android:gravity="center" android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🔥  My Score &amp; Streak" android:textSize="20sp"
+                android:textStyle="bold" android:textColor="#FFFFFF"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvDate" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="12sp"
+            android:textColor="#CCE8F5E9" android:layout_marginTop="4dp" android:layout_marginStart="40dp"/>
+    </LinearLayout>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent"
+        android:padding="20dp" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/score_card_bg" android:orientation="vertical"
+                android:padding="28dp" android:gravity="center" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Today's Sunnah Score" android:textSize="14sp" android:textColor="#CCE8F5E9"/>
+                <TextView android:id="@+id/tvTotalScore" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0" android:textSize="72sp"
+                    android:textStyle="bold" android:textColor="#FFFFFF"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="points" android:textSize="14sp" android:textColor="#CCE8F5E9"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/streak_card_bg" android:orientation="horizontal"
+                android:padding="22dp" android:gravity="center_vertical" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🔥" android:textSize="40sp" android:layout_marginEnd="16dp"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Current Streak" android:textSize="13sp" android:textColor="#CCE8F5E9"/>
+                    <TextView android:id="@+id/tvStreak" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 Days"
+                        android:textSize="30sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="vertical"
+                android:padding="20dp" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Breakdown" android:textSize="16sp" android:textStyle="bold"
+                    android:textColor="@color/primary" android:layout_marginBottom="14dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="🕌" android:textSize="22sp" android:layout_marginEnd="12dp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Namaz Completed"
+                        android:textSize="15sp" android:textColor="@color/text_primary"/>
+                    <TextView android:id="@+id/tvNamazCount" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 / 5"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider" android:layout_marginBottom="12dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📿" android:textSize="22sp" android:layout_marginEnd="12dp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Sunnah Acts"
+                        android:textSize="15sp" android:textColor="@color/text_primary"/>
+                    <TextView android:id="@+id/tvSunnahCount" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="0 / 6"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp"
+                    android:background="@color/divider" android:layout_marginBottom="12dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="📖" android:textSize="22sp" android:layout_marginEnd="12dp"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Reflection Written"
+                        android:textSize="15sp" android:textColor="@color/text_primary"/>
+                    <TextView android:id="@+id/tvReflectionDone" android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" android:text="No"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="vertical"
+                android:padding="20dp" android:layout_marginBottom="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                        android:layout_weight="1" android:text="Score History"
+                        android:textSize="16sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                    <Button android:id="@+id/btnDeleteHistory" android:layout_width="wrap_content"
+                        android:layout_height="34dp" android:text="Delete All"
+                        android:textColor="@color/white" style="@style/DangerButton"/>
+                </LinearLayout>
+                <TextView android:id="@+id/tvScoreHistory" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:text="No history yet."
+                    android:textSize="14sp" android:textColor="@color/text_secondary"
+                    android:lineSpacingMultiplier="1.6"/>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

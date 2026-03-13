@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/header_bg" android:orientation="vertical"
+        android:padding="24dp" android:paddingBottom="30dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+                android:text="←" android:textSize="22sp" android:textColor="#FFFFFF"
+                android:gravity="center" android:clickable="true" android:focusable="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🕌  Track Namaz" android:textSize="20sp" android:textStyle="bold"
+                android:textColor="#FFFFFF"/>
+        </LinearLayout>
+        <TextView android:id="@+id/tvDate" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textSize="12sp"
+            android:textColor="#CCE8F5E9" android:layout_marginTop="4dp" android:layout_marginStart="40dp"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="20dp" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Progress card -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="vertical"
+                android:padding="20dp" android:layout_marginBottom="16dp">
+                <TextView android:id="@+id/tvProgress" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:text="0 / 5 Prayers Completed"
+                    android:textSize="18sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tap a row to mark as completed" android:textSize="13sp"
+                    android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+                <!-- Progress bar -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="8dp"
+                    android:background="#E8F5E9" android:layout_marginTop="12dp">
+                    <View android:id="@+id/progressBar" android:layout_width="0dp" android:layout_height="8dp"
+                        android:background="#1B6B1B" android:layout_weight="0"/>
+                    <View android:layout_width="0dp" android:layout_height="8dp"
+                        android:background="#E8F5E9" android:layout_weight="5"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Prayer rows -->
+            <LinearLayout android:id="@+id/rowFajr" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:background="@drawable/namaz_row_bg"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp" android:layout_marginBottom="10dp"
+                android:clickable="true" android:focusable="true">
+                <CheckBox android:id="@+id/cbFajr" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:buttonTint="@color/primary"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Fajr" android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Pre-dawn prayer" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🌅" android:textSize="26sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/rowDhuhr" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:background="@drawable/namaz_row_bg"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp" android:layout_marginBottom="10dp"
+                android:clickable="true" android:focusable="true">
+                <CheckBox android:id="@+id/cbDhuhr" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:buttonTint="@color/primary"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Dhuhr" android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Midday prayer" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="☀️" android:textSize="26sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/rowAsr" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:background="@drawable/namaz_row_bg"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp" android:layout_marginBottom="10dp"
+                android:clickable="true" android:focusable="true">
+                <CheckBox android:id="@+id/cbAsr" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:buttonTint="@color/primary"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Asr" android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Afternoon prayer" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🌤️" android:textSize="26sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/rowMaghrib" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:background="@drawable/namaz_row_bg"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp" android:layout_marginBottom="10dp"
+                android:clickable="true" android:focusable="true">
+                <CheckBox android:id="@+id/cbMaghrib" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:buttonTint="@color/primary"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Maghrib" android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Sunset prayer" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🌇" android:textSize="26sp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/rowIsha" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:background="@drawable/namaz_row_bg"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:padding="16dp" android:layout_marginBottom="10dp"
+                android:clickable="true" android:focusable="true">
+                <CheckBox android:id="@+id/cbIsha" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:buttonTint="@color/primary"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Isha" android:textSize="16sp" android:textStyle="bold"
+                        android:textColor="@color/text_primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Night prayer" android:textSize="12sp" android:textColor="@color/text_secondary"/>
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="🌙" android:textSize="26sp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="20dp">
+        <Button android:id="@+id/btnSaveNamaz" android:layout_width="match_parent"
+            android:layout_height="56dp" android:text="Save Namaz"
+            android:textColor="@color/white" style="@style/PrimaryButton"/>
+    </LinearLayout>
+</LinearLayout>

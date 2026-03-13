@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_main">#F0F7F0</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="bg_surface">#E8F5E9</color>
+    <color name="bg_header_start">#1A5C1A</color>
+    <color name="bg_header_end">#2E8B2E</color>
+
+    <!-- Greens -->
+    <color name="primary">#1B6B1B</color>
+    <color name="primary_dark">#0F4A0F</color>
+    <color name="primary_mid">#2E7D32</color>
+    <color name="primary_light">#43A047</color>
+    <color name="accent">#66BB6A</color>
+    <color name="accent_light">#C8E6C9</color>
+    <color name="green_soft">#E8F5E9</color>
+
+    <!-- Gold / Premium -->
+    <color name="gold">#F9A825</color>
+    <color name="gold_dark">#E65100</color>
+    <color name="gold_light">#FFF8E1</color>
+    <color name="gold_mid">#FFB300</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A2E1A</color>
+    <color name="text_secondary">#4A7A4A</color>
+    <color name="text_hint">#90A4AE</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    <color name="text_gold">#E65100</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Dividers -->
+    <color name="divider">#C8E6C9</color>
+    <color name="border">#A5D6A7</color>
+
+    <!-- Danger -->
+    <color name="red_delete">#C62828</color>
+    <color name="red_light">#FFCDD2</color>
+
+    <!-- Streak -->
+    <color name="streak_start">#E65100</color>
+    <color name="streak_end">#FF8F00</color>
+
+    <!-- Special screens -->
+    <color name="tasbeeh_bg_start">#1A5C1A</color>
+    <color name="tasbeeh_bg_end">#0D3B0D</color>
+    <color name="qibla_bg">#0F3A0F</color>
+    <color name="compass_gold">#FFD700</color>
+    <color name="calendar_header">#1B6B1B</color>
+
+    <!-- Overlay -->
+    <color name="scrim">#44000000</color>
+    <color name="card_shadow">#1A1B5E20</color>
+</resources>

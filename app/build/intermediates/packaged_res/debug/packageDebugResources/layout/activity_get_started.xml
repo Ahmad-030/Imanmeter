@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="300dp"
+        android:background="@drawable/header_bg" android:orientation="vertical"
+        android:gravity="center" android:padding="36dp">
+        <TextView android:id="@+id/tvOnboardEmoji"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="☪" android:textSize="72sp" android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Welcome to ImanMeter" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="#FFFFFF" android:gravity="center"/>
+        <View android:layout_width="50dp" android:layout_height="2dp"
+            android:background="#FFD700" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Your complete Islamic lifestyle companion"
+            android:textSize="14sp" android:textColor="#CCE8F5E9" android:gravity="center"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="20dp" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout android:id="@+id/card1"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="20dp" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="48dp" android:layout_height="48dp"
+                    android:text="🕌" android:textSize="28sp" android:gravity="center"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Track All 5 Prayers" android:textSize="15sp" android:textStyle="bold"
+                        android:textColor="@color/primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Log your Namaz with a single tap every day"
+                        android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/card2"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="20dp" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="48dp" android:layout_height="48dp"
+                    android:text="📿" android:textSize="28sp" android:gravity="center"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Digital Tasbeeh Counter" android:textSize="15sp" android:textStyle="bold"
+                        android:textColor="@color/primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Count your Dhikr with haptic feedback"
+                        android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/card3"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="20dp" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="48dp" android:layout_height="48dp"
+                    android:text="🧭" android:textSize="28sp" android:gravity="center"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Qibla Direction Finder" android:textSize="15sp" android:textStyle="bold"
+                        android:textColor="@color/primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Animated compass always pointing to Makkah"
+                        android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/card4"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="20dp" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="48dp" android:layout_height="48dp"
+                    android:text="🗓️" android:textSize="28sp" android:gravity="center"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Islamic Calendar" android:textSize="15sp" android:textStyle="bold"
+                        android:textColor="@color/primary"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Hijri dates &amp; key Islamic events at a glance"
+                        android:textSize="13sp" android:textColor="@color/text_secondary" android:layout_marginTop="3dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="24dp">
+        <Button android:id="@+id/btnGetStarted"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Begin Your Journey →" android:textColor="@color/white"
+            style="@style/PrimaryButton"/>
+    </LinearLayout>
+</LinearLayout>
