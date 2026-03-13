@@ -17,6 +17,7 @@
     <color name="gold_light">#FFF8E1</color>
     <color name="gold_mid">#FFB300</color>
     <color name="green_soft">#E8F5E9</color>
+    <color name="ic_launcher_background">#072C25</color>
     <color name="primary">#1B6B1B</color>
     <color name="primary_dark">#0F4A0F</color>
     <color name="primary_light">#43A047</color>

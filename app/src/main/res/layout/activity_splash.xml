@@ -23,8 +23,4 @@
         android:textSize="15sp" android:textColor="#CCE8F5E9"
         android:gravity="center" android:fontFamily="sans-serif-light"/>
 
-    <TextView android:id="@+id/tvSplashVersion"
-        android:layout_width="wrap_content" android:layout_height="wrap_content"
-        android:text="v2.0" android:textSize="11sp" android:textColor="#66FFFFFF"
-        android:layout_marginTop="40dp"/>
 </LinearLayout>

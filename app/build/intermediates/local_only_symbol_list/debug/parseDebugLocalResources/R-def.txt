@@ -25,6 +25,7 @@ color gold_dark
 color gold_light
 color gold_mid
 color green_soft
+color ic_launcher_background
 color primary
 color primary_dark
 color primary_light
@@ -52,6 +53,7 @@ drawable calendar_header_bg
 drawable card_bg
 drawable compass_circle
 drawable compass_needle
+drawable divider_dot
 drawable event_card_bg
 drawable header_bg
 drawable input_bg
@@ -148,7 +150,6 @@ id tvScoreHistory
 id tvSplashEmoji
 id tvSplashTagline
 id tvSplashTitle
-id tvSplashVersion
 id tvStreak
 id tvSunnahCount
 id tvTargetLabel
@@ -168,6 +169,7 @@ layout activity_splash
 layout activity_tasbeeh
 layout activity_tips
 mipmap ic_launcher
+mipmap ic_launcher_foreground
 mipmap ic_launcher_round
 string alhamdulillah
 string allahuakbar
