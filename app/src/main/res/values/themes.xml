@@ -1,47 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="Theme.ImanMeter" parent="Theme.MaterialComponents.Light.NoActionBar">
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ImanMeter" parent="Theme.MaterialComponents.DayNight.NoActionBar">
         <item name="colorPrimary">@color/primary</item>
         <item name="colorPrimaryDark">@color/primary_dark</item>
         <item name="colorAccent">@color/accent</item>
         <item name="android:windowBackground">@color/bg_main</item>
-        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:statusBarColor">@color/bg_main</item>
+        <item name="android:navigationBarColor">@color/bg_main</item>
         <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
         <item name="buttonStyle">@style/PrimaryButton</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
     </style>
 
-    <style name="PrimaryButton" parent="Widget.AppCompat.Button">
+    <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
         <item name="android:background">@drawable/btn_primary</item>
-        <item name="android:textColor">@color/white</item>
+        <item name="android:textColor">@color/bg_main</item>
         <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:padding">14dp</item>
-        <item name="android:letterSpacing">0.06</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:letterSpacing">0.08</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="cornerRadius">16dp</item>
     </style>
 
-    <style name="DangerButton" parent="Widget.AppCompat.Button">
+    <style name="DangerButton" parent="Widget.MaterialComponents.Button">
         <item name="android:background">@drawable/btn_danger</item>
         <item name="android:textColor">@color/white</item>
         <item name="android:textSize">12sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:paddingStart">14dp</item>
-        <item name="android:paddingEnd">14dp</item>
-        <item name="android:paddingTop">8dp</item>
-        <item name="android:paddingBottom">8dp</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingBottom">10dp</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
     </style>
 
-    <style name="GoldButton" parent="Widget.AppCompat.Button">
+    <style name="GoldButton" parent="Widget.MaterialComponents.Button">
         <item name="android:background">@drawable/btn_gold</item>
-        <item name="android:textColor">@color/white</item>
+        <item name="android:textColor">@color/bg_main</item>
         <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
-        <item name="android:padding">14dp</item>
-        <item name="android:letterSpacing">0.06</item>
+        <item name="android:padding">16dp</item>
+        <item name="android:letterSpacing">0.08</item>
         <item name="android:insetTop">0dp</item>
         <item name="android:insetBottom">0dp</item>
+        <item name="android:stateListAnimator">@null</item>
     </style>
+
 </resources>

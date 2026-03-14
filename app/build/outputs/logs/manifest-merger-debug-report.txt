@@ -92,7 +92,7 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\am
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:7:9-35
 	android:theme
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:12:9-47
-activity#com.burgaynet.imanmeter.SplashActivity
+activity#com.cisneros.imanmeter.SplashActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:14:9-19:20
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:14:74-110
@@ -110,7 +110,7 @@ category#android.intent.category.LAUNCHER
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:17:17-76
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:17:27-74
-activity#com.burgaynet.imanmeter.GetStartedActivity
+activity#com.cisneros.imanmeter.GetStartedActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:86-122
@@ -118,7 +118,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:19-53
-activity#com.burgaynet.imanmeter.MenuActivity
+activity#com.cisneros.imanmeter.MenuActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:86-122
@@ -126,7 +126,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:19-47
-activity#com.burgaynet.imanmeter.NamazTrackerActivity
+activity#com.cisneros.imanmeter.NamazTrackerActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:86-122
@@ -134,7 +134,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:19-55
-activity#com.burgaynet.imanmeter.ChecklistActivity
+activity#com.cisneros.imanmeter.ChecklistActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:86-122
@@ -142,7 +142,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:19-52
-activity#com.burgaynet.imanmeter.AddSunnahActivity
+activity#com.cisneros.imanmeter.AddSunnahActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:86-122
@@ -150,7 +150,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:19-52
-activity#com.burgaynet.imanmeter.ReflectionActivity
+activity#com.cisneros.imanmeter.ReflectionActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:86-122
@@ -158,7 +158,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:19-53
-activity#com.burgaynet.imanmeter.ScoreActivity
+activity#com.cisneros.imanmeter.ScoreActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:86-122
@@ -166,7 +166,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:19-48
-activity#com.burgaynet.imanmeter.TipsActivity
+activity#com.cisneros.imanmeter.TipsActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:86-122
@@ -174,7 +174,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:19-47
-activity#com.burgaynet.imanmeter.AboutActivity
+activity#com.cisneros.imanmeter.AboutActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:86-122
@@ -182,7 +182,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:19-48
-activity#com.burgaynet.imanmeter.TasbeehActivity
+activity#com.cisneros.imanmeter.TasbeehActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:86-122
@@ -190,7 +190,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:19-50
-activity#com.burgaynet.imanmeter.QiblaActivity
+activity#com.cisneros.imanmeter.QiblaActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:86-122
@@ -198,7 +198,7 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:19-48
-activity#com.burgaynet.imanmeter.IslamicCalendarActivity
+activity#com.cisneros.imanmeter.IslamicCalendarActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:86-122
@@ -330,7 +330,7 @@ ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transfo
 		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
 	android:name
 		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
-permission#com.burgaynet.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+permission#com.cisneros.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
 		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
@@ -340,7 +340,7 @@ uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
-uses-permission#com.burgaynet.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission#com.cisneros.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:26:22-94

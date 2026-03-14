@@ -1,55 +1,65 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Backgrounds -->
-    <color name="bg_main">#F0F7F0</color>
-    <color name="bg_card">#FFFFFF</color>
-    <color name="bg_surface">#E8F5E9</color>
-    <color name="bg_header_start">#1A5C1A</color>
-    <color name="bg_header_end">#2E8B2E</color>
+    <!-- === BACKGROUNDS === -->
+    <color name="bg_main">#070F0A</color>
+    <color name="bg_card">#0D1A10</color>
+    <color name="bg_surface">#111E14</color>
+    <color name="bg_elevated">#162219</color>
+    <color name="bg_glass">#1A2C1E</color>
 
-    <!-- Greens -->
-    <color name="primary">#1B6B1B</color>
-    <color name="primary_dark">#0F4A0F</color>
-    <color name="primary_mid">#2E7D32</color>
-    <color name="primary_light">#43A047</color>
-    <color name="accent">#66BB6A</color>
-    <color name="accent_light">#C8E6C9</color>
-    <color name="green_soft">#E8F5E9</color>
+    <!-- === PRIMARY EMERALD === -->
+    <color name="primary">#00E676</color>
+    <color name="primary_dark">#00C853</color>
+    <color name="primary_mid">#00BFA5</color>
+    <color name="primary_light">#69F0AE</color>
+    <color name="primary_glow">#1A4D2E</color>
+    <color name="primary_ultra_dim">#0D2918</color>
+    <color name="accent">#00E5FF</color>
+    <color name="accent_dim">#0D2D33</color>
+    <color name="green_soft">#0A2010</color>
 
-    <!-- Gold / Premium -->
-    <color name="gold">#F9A825</color>
-    <color name="gold_dark">#E65100</color>
+    <!-- === GOLD / PREMIUM === -->
+    <color name="gold">#FFD740</color>
+    <color name="gold_dark">#FF9800</color>
     <color name="gold_light">#FFF8E1</color>
-    <color name="gold_mid">#FFB300</color>
+    <color name="gold_mid">#FFC400</color>
+    <color name="gold_glow">#3D2800</color>
 
-    <!-- Text -->
-    <color name="text_primary">#1A2E1A</color>
-    <color name="text_secondary">#4A7A4A</color>
-    <color name="text_hint">#90A4AE</color>
+    <!-- === TEXT === -->
+    <color name="text_primary">#E8F5EC</color>
+    <color name="text_secondary">#7DB88A</color>
+    <color name="text_hint">#3D6647</color>
     <color name="text_on_dark">#FFFFFF</color>
-    <color name="text_gold">#E65100</color>
+    <color name="text_gold">#FFD740</color>
     <color name="white">#FFFFFF</color>
+    <color name="text_dim">#4A7A56</color>
 
-    <!-- Dividers -->
-    <color name="divider">#C8E6C9</color>
-    <color name="border">#A5D6A7</color>
+    <!-- === DIVIDERS / BORDERS === -->
+    <color name="divider">#1A3D22</color>
+    <color name="border">#1F4A29</color>
+    <color name="border_bright">#2A6B38</color>
 
-    <!-- Danger -->
-    <color name="red_delete">#C62828</color>
-    <color name="red_light">#FFCDD2</color>
+    <!-- === DANGER === -->
+    <color name="red_delete">#FF1744</color>
+    <color name="red_light">#FF5252</color>
+    <color name="red_dim">#3D0A12</color>
 
-    <!-- Streak -->
-    <color name="streak_start">#E65100</color>
+    <!-- === STREAK FIRE === -->
+    <color name="streak_start">#FF6D00</color>
     <color name="streak_end">#FF8F00</color>
+    <color name="streak_glow">#3D1A00</color>
 
-    <!-- Special screens -->
-    <color name="tasbeeh_bg_start">#1A5C1A</color>
-    <color name="tasbeeh_bg_end">#0D3B0D</color>
-    <color name="qibla_bg">#0F3A0F</color>
-    <color name="compass_gold">#FFD700</color>
-    <color name="calendar_header">#1B6B1B</color>
+    <!-- === SPECIAL SCREENS === -->
+    <color name="tasbeeh_bg_start">#050D07</color>
+    <color name="tasbeeh_bg_end">#0A1A0C</color>
+    <color name="qibla_bg">#050B08</color>
+    <color name="compass_gold">#FFD740</color>
+    <color name="calendar_header">#00C853</color>
 
-    <!-- Overlay -->
-    <color name="scrim">#44000000</color>
-    <color name="card_shadow">#1A1B5E20</color>
+    <!-- === OVERLAY / FX === -->
+    <color name="scrim">#99000000</color>
+    <color name="card_shadow">#33000000</color>
+    <color name="glow_green">#3300E676</color>
+    <color name="glow_gold">#33FFD740</color>
+
 </resources>

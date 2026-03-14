@@ -1,4 +1,4 @@
-com.burgaynet.imanmeter
+com.cisneros.imanmeter
 anim abc_fade_in
 anim abc_fade_out
 anim abc_grow_fade_in_from_bottom
@@ -1374,7 +1374,7 @@ color abc_tint_seek_thumb
 color abc_tint_spinner
 color abc_tint_switch_track
 color accent
-color accent_light
+color accent_dim
 color accent_material_dark
 color accent_material_light
 color androidx_core_ripple_material_light
@@ -1384,11 +1384,12 @@ color background_floating_material_light
 color background_material_dark
 color background_material_light
 color bg_card
-color bg_header_end
-color bg_header_start
+color bg_elevated
+color bg_glass
 color bg_main
 color bg_surface
 color border
+color border_bright
 color bright_foreground_disabled_material_dark
 color bright_foreground_disabled_material_light
 color bright_foreground_inverse_material_dark
@@ -1453,8 +1454,11 @@ color error_color_material_dark
 color error_color_material_light
 color foreground_material_dark
 color foreground_material_light
+color glow_gold
+color glow_green
 color gold
 color gold_dark
+color gold_glow
 color gold_light
 color gold_mid
 color green_soft
@@ -2121,6 +2125,7 @@ color primary
 color primary_dark
 color primary_dark_material_dark
 color primary_dark_material_light
+color primary_glow
 color primary_light
 color primary_material_dark
 color primary_material_light
@@ -2129,8 +2134,10 @@ color primary_text_default_material_dark
 color primary_text_default_material_light
 color primary_text_disabled_material_dark
 color primary_text_disabled_material_light
+color primary_ultra_dim
 color qibla_bg
 color red_delete
+color red_dim
 color red_light
 color ripple_material_dark
 color ripple_material_light
@@ -2140,6 +2147,7 @@ color secondary_text_default_material_light
 color secondary_text_disabled_material_dark
 color secondary_text_disabled_material_light
 color streak_end
+color streak_glow
 color streak_start
 color switch_thumb_disabled_material_dark
 color switch_thumb_disabled_material_light
@@ -2149,6 +2157,7 @@ color switch_thumb_normal_material_dark
 color switch_thumb_normal_material_light
 color tasbeeh_bg_end
 color tasbeeh_bg_start
+color text_dim
 color text_gold
 color text_hint
 color text_on_dark
@@ -3039,6 +3048,7 @@ drawable abc_textfield_search_activated_mtrl_alpha
 drawable abc_textfield_search_default_mtrl_alpha
 drawable abc_textfield_search_material
 drawable abc_vector_test
+drawable about_hero_bg
 drawable avd_hide_password
 drawable avd_show_password
 drawable btn_checkbox_checked_mtrl
@@ -3058,6 +3068,7 @@ drawable calendar_header_bg
 drawable card_bg
 drawable compass_circle
 drawable compass_needle
+drawable compass_outer_ring
 drawable design_fab_background
 drawable design_ic_visibility
 drawable design_ic_visibility_off
@@ -3065,7 +3076,10 @@ drawable design_password_eye
 drawable design_snackbar_background
 drawable divider_dot
 drawable event_card_bg
+drawable feature_icon_bg_gold
+drawable feature_icon_bg_green
 drawable header_bg
+drawable hijri_day_badge
 drawable ic_arrow_back_black_24
 drawable ic_call_answer
 drawable ic_call_answer_low
@@ -3107,6 +3121,8 @@ drawable material_ic_keyboard_arrow_previous_black_24dp
 drawable material_ic_keyboard_arrow_right_black_24dp
 drawable material_ic_menu_arrow_down_black_24dp
 drawable material_ic_menu_arrow_up_black_24dp
+drawable menu_card_bg
+drawable menu_card_wide
 drawable mtrl_bottomsheet_drag_handle
 drawable mtrl_checkbox_button
 drawable mtrl_checkbox_button_checked_unchecked
@@ -3160,13 +3176,20 @@ drawable notification_template_icon_bg
 drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
+drawable onboard_icon_bg
 drawable pill_green
 drawable pill_score
 drawable pill_streak
+drawable progress_fill
+drawable progress_pill
+drawable progress_track
 drawable qibla_bg
 drawable qibla_card_bg
 drawable score_card_bg
 drawable splash_bg
+drawable splash_glow_ring
+drawable stat_card_namaz
+drawable stat_card_sunnah
 drawable streak_card_bg
 drawable tasbeeh_bg
 drawable tasbeeh_btn
@@ -3726,7 +3749,6 @@ id tvHijriDay
 id tvHistory
 id tvMonthYear
 id tvNamazCount
-id tvOnboardEmoji
 id tvProgress
 id tvQiblaDegrees
 id tvQiblaStatus

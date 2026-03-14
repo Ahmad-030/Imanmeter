@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.burgaynet.imanmeter"
-    android:versionCode="2"
-    android:versionName="2.0" >
+    package="com.cisneros.imanmeter"
+    android:versionCode="1"
+    android:versionName="1.0" >
 
     <uses-sdk
         android:minSdkVersion="24"
@@ -11,10 +11,10 @@
     <uses-permission android:name="android.permission.VIBRATE" />
 
     <permission
-        android:name="com.burgaynet.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="com.cisneros.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature" />
 
-    <uses-permission android:name="com.burgaynet.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <uses-permission android:name="com.cisneros.imanmeter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 
     <application
         android:allowBackup="true"
@@ -28,7 +28,7 @@
         android:testOnly="true"
         android:theme="@style/Theme.ImanMeter" >
         <activity
-            android:name="com.burgaynet.imanmeter.SplashActivity"
+            android:name="com.cisneros.imanmeter.SplashActivity"
             android:exported="true"
             android:screenOrientation="portrait" >
             <intent-filter>
@@ -38,57 +38,57 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.burgaynet.imanmeter.GetStartedActivity"
+            android:name="com.cisneros.imanmeter.GetStartedActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.MenuActivity"
+            android:name="com.cisneros.imanmeter.MenuActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.NamazTrackerActivity"
+            android:name="com.cisneros.imanmeter.NamazTrackerActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.ChecklistActivity"
+            android:name="com.cisneros.imanmeter.ChecklistActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.AddSunnahActivity"
+            android:name="com.cisneros.imanmeter.AddSunnahActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.ReflectionActivity"
+            android:name="com.cisneros.imanmeter.ReflectionActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.ScoreActivity"
+            android:name="com.cisneros.imanmeter.ScoreActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.TipsActivity"
+            android:name="com.cisneros.imanmeter.TipsActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.AboutActivity"
+            android:name="com.cisneros.imanmeter.AboutActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.TasbeehActivity"
+            android:name="com.cisneros.imanmeter.TasbeehActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.QiblaActivity"
+            android:name="com.cisneros.imanmeter.QiblaActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
         <activity
-            android:name="com.burgaynet.imanmeter.IslamicCalendarActivity"
+            android:name="com.cisneros.imanmeter.IslamicCalendarActivity"
             android:exported="false"
             android:screenOrientation="portrait" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"
-            android:authorities="com.burgaynet.imanmeter.androidx-startup"
+            android:authorities="com.cisneros.imanmeter.androidx-startup"
             android:exported="false" >
             <meta-data
                 android:name="androidx.emoji2.text.EmojiCompatInitializer"
