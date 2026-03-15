@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-34:12
-INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-34:12
-INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-34:12
-INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-34:12
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:2:1-35:12
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.9\transforms\1ad575f43947b03a783ce6261c36d507\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.9\transforms\f11eedec15d22e70592abcd137dc1e41\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\amtal\.gradle\caches\8.9\transforms\f2fa7e1daa07ece019ce9992ed5a8e58\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
@@ -57,9 +57,17 @@ uses-permission#android.permission.VIBRATE
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:4:5-65
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:4:22-63
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:5:5-78
+	android:name
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:5:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:6:5-80
+	android:name
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:6:22-78
 application
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:6:5-32:19
-INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:6:5-32:19
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:7:5-33:19
+INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:7:5-33:19
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.9\transforms\1ad575f43947b03a783ce6261c36d507\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.9\transforms\1ad575f43947b03a783ce6261c36d507\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.9\transforms\f11eedec15d22e70592abcd137dc1e41\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
@@ -81,68 +89,60 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\am
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.9\transforms\96ac2b7d1e42fdf6e7b010d75f3ea71b\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:11:9-35
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:12:9-35
 	android:label
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:9:9-41
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:10:9-41
 	android:roundIcon
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:10:9-54
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:11:9-54
 	android:icon
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:8:9-43
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:9:9-43
 	android:allowBackup
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:7:9-35
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:8:9-35
 	android:theme
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:12:9-47
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:13:9-47
 activity#com.cisneros.imanmeter.SplashActivity
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:14:9-19:20
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:15:9-20:20
 	android:screenOrientation
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:14:74-110
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:15:74-110
 	android:exported
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:14:50-73
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:15:50-73
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:14:19-49
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:15:19-49
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:15:13-18:29
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:16:13-19:29
 action#android.intent.action.MAIN
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:16:17-68
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:17:17-68
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:16:25-66
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:17:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:17:17-76
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:18:17-76
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:17:27-74
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:18:27-74
 activity#com.cisneros.imanmeter.GetStartedActivity
-ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:9-124
-	android:screenOrientation
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:86-122
-	android:exported
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:61-85
-	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:20:19-53
-activity#com.cisneros.imanmeter.MenuActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:19-47
-activity#com.cisneros.imanmeter.NamazTrackerActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:21:19-53
+activity#com.cisneros.imanmeter.MenuActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:19-55
-activity#com.cisneros.imanmeter.ChecklistActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:22:19-47
+activity#com.cisneros.imanmeter.NamazTrackerActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:19-52
-activity#com.cisneros.imanmeter.AddSunnahActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:23:19-55
+activity#com.cisneros.imanmeter.ChecklistActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:86-122
@@ -150,62 +150,70 @@ ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:9-124
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:61-85
 	android:name
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:24:19-52
-activity#com.cisneros.imanmeter.ReflectionActivity
+activity#com.cisneros.imanmeter.AddSunnahActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:19-53
-activity#com.cisneros.imanmeter.ScoreActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:25:19-52
+activity#com.cisneros.imanmeter.ReflectionActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:19-48
-activity#com.cisneros.imanmeter.TipsActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:26:19-53
+activity#com.cisneros.imanmeter.ScoreActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:19-47
-activity#com.cisneros.imanmeter.AboutActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:27:19-48
+activity#com.cisneros.imanmeter.TipsActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:19-48
-activity#com.cisneros.imanmeter.TasbeehActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:28:19-47
+activity#com.cisneros.imanmeter.AboutActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:19-50
-activity#com.cisneros.imanmeter.QiblaActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:29:19-48
+activity#com.cisneros.imanmeter.TasbeehActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:19-48
-activity#com.cisneros.imanmeter.IslamicCalendarActivity
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:30:19-50
+activity#com.cisneros.imanmeter.QiblaActivity
 ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:9-124
 	android:screenOrientation
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:86-122
 	android:exported
 		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:61-85
 	android:name
-		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:19-58
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:31:19-48
+activity#com.cisneros.imanmeter.IslamicCalendarActivity
+ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:32:9-124
+	android:screenOrientation
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:32:86-122
+	android:exported
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:32:61-85
+	android:name
+		ADDED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml:32:19-58
 uses-sdk
 INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from D:\ImanMeterV2\app\src\main\AndroidManifest.xml

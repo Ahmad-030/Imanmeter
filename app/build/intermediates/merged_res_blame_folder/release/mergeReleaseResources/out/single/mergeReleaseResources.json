@@ -1,11 +1,11 @@
 [
     {
-        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_btn_danger.xml.flat",
-        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\btn_danger.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-hdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_btn_danger.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\btn_danger.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_btn_gold.xml.flat",
@@ -32,12 +32,12 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/progress_pill.xml"
     },
     {
-        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_streak_card_bg.xml.flat",
-        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\streak_card_bg.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\anim_fade_in.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\anim\\fade_in.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_streak_card_bg.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\streak_card_bg.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_btn_primary.xml.flat",
@@ -46,10 +46,6 @@
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_compass_outer_ring.xml.flat",
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/compass_outer_ring.xml"
-    },
-    {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_calendar_event_dot.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/calendar_event_dot.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\anim_slide_out_right.xml.flat",
@@ -84,10 +80,6 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/onboard_icon_bg.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_scale_in.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/scale_in.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-xxxhdpi\\ic_launcher_foreground.webp"
     },
@@ -96,12 +88,12 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/qibla_bg.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_feature_icon_bg_gold.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/feature_icon_bg_gold.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-mdpi_ic_launcher_round.webp.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_compass_outer_ring.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\compass_outer_ring.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-hdpi_ic_launcher.webp.flat",
@@ -116,12 +108,12 @@
         "source": "com.cisneros.imanmeter.app-main-32:/layout/activity_splash.xml"
     },
     {
-        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\anim_slide_in_right.xml.flat",
-        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\anim\\slide_in_right.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_splash.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\anim_slide_in_right.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\anim\\slide_in_right.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_menu.xml.flat",
@@ -134,10 +126,6 @@
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_pill_score.xml.flat",
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/pill_score.xml"
-    },
-    {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_slide_out_right.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/slide_out_right.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_splash_bg.xml.flat",
@@ -156,16 +144,16 @@
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\qibla_card_bg.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_slide_out_left.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/slide_out_left.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_card_bg.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\card_bg.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_tasbeeh.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\layout\\activity_tasbeeh.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_progress_track.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\progress_track.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_about.xml.flat",
@@ -176,16 +164,16 @@
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-xxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_stat_card_sunnah.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/stat_card_sunnah.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_hijri_day_badge.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\hijri_day_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_splash_glow_ring.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\splash_glow_ring.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_header_bg.xml.flat",
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/header_bg.xml"
-    },
-    {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_compass_needle.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/compass_needle.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_tasbeeh_bg.xml.flat",
@@ -226,10 +214,6 @@
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_tasbeeh_bg.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\tasbeeh_bg.xml"
-    },
-    {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_btn_gold.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/btn_gold.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_tasbeeh_counter_bg.xml.flat",
@@ -284,10 +268,6 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/divider_dot.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_btn_danger.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/btn_danger.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_calendar_day_today.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\calendar_day_today.xml"
     },
@@ -320,10 +300,6 @@
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_slide_in_left.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/slide_in_left.xml"
-    },
-    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\anim_item_slide_up.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\anim\\item_slide_up.xml"
     },
@@ -352,6 +328,10 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/namaz_row_bg.xml"
     },
     {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_feature_icon_bg_gold.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\feature_icon_bg_gold.xml"
+    },
+    {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
@@ -364,12 +344,12 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/menu_card_wide.xml"
     },
     {
-        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_score.xml.flat",
-        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\layout\\activity_score.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_stat_card_sunnah.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\stat_card_sunnah.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_slide_in_right.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/slide_in_right.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_score.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\layout\\activity_score.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/layout_activity_about.xml.flat",
@@ -380,12 +360,16 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/card_bg.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_fade_in.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/fade_in.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_feature_icon_bg_green.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\feature_icon_bg_green.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/layout_activity_add_sunnah.xml.flat",
         "source": "com.cisneros.imanmeter.app-main-32:/layout/activity_add_sunnah.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_progress_fill.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\progress_fill.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_tasbeeh_reset_btn.xml.flat",
@@ -394,6 +378,10 @@
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_header_bg.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\header_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_stat_card_namaz.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\stat_card_namaz.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_qibla_bg.xml.flat",
@@ -416,8 +404,8 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/progress_track.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_fade_out.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/fade_out.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_menu_card_bg.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\menu_card_bg.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-hdpi_ic_launcher_foreground.webp.flat",
@@ -432,10 +420,6 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/tip_card_bg.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/anim_item_slide_up.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/anim/item_slide_up.xml"
-    },
-    {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_tasbeeh_selector_bg.xml.flat",
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/tasbeeh_selector_bg.xml"
     },
@@ -446,6 +430,10 @@
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-xxhdpi\\ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_menu_card_wide.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\menu_card_wide.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_splash_glow_ring.xml.flat",
@@ -464,8 +452,8 @@
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\mipmap-mdpi\\ic_launcher.webp"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_event_card_bg.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/event_card_bg.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_progress_pill.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\progress_pill.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/layout_activity_qibla.xml.flat",
@@ -476,16 +464,12 @@
         "source": "com.cisneros.imanmeter.app-main-32:/drawable/feature_icon_bg_green.xml"
     },
     {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_hijri_day_badge.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/hijri_day_badge.xml"
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_onboard_icon_bg.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\onboard_icon_bg.xml"
     },
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\layout_activity_reflection.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\layout\\activity_reflection.xml"
-    },
-    {
-        "merged": "com.cisneros.imanmeter.app-release-31:/drawable_pill_streak.xml.flat",
-        "source": "com.cisneros.imanmeter.app-main-32:/drawable/pill_streak.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_about_hero_bg.xml.flat",
@@ -494,6 +478,10 @@
     {
         "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_compass_circle.xml.flat",
         "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\compass_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-release-31:\\drawable_about_hero_bg.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.9\\com.cisneros.imanmeter.app-main-32:\\drawable\\about_hero_bg.xml"
     },
     {
         "merged": "com.cisneros.imanmeter.app-release-31:/drawable_pill_green.xml.flat",

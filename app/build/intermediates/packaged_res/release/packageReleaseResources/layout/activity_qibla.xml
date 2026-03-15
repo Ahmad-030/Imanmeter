@@ -1,182 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="@drawable/qibla_bg">
-
-    <!-- Header -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:paddingStart="20dp"
-        android:paddingEnd="20dp"
-        android:paddingTop="36dp"
-        android:paddingBottom="12dp">
-        <TextView android:id="@+id/btnBack"
-            android:layout_width="44dp" android:layout_height="44dp"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@drawable/qibla_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="20dp" android:paddingEnd="20dp" android:paddingTop="36dp" android:paddingBottom="12dp">
+        <TextView android:id="@+id/btnBack" android:layout_width="44dp" android:layout_height="44dp"
             android:text="←" android:textSize="22sp" android:textColor="#88FFFFFF"
             android:gravity="center" android:clickable="true" android:focusable="true"/>
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🧭  Qibla Direction"
-            android:textSize="20sp"
-            android:textStyle="bold"
-            android:textColor="#FFFFFF"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🧭  Qibla Direction" android:textSize="20sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
     </LinearLayout>
-
-    <!-- Status card -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@drawable/qibla_card_bg"
-        android:orientation="vertical"
-        android:padding="16dp"
-        android:gravity="center"
-        android:layout_marginStart="20dp"
-        android:layout_marginEnd="20dp"
-        android:layout_marginBottom="8dp">
-        <TextView android:id="@+id/tvQiblaStatus"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🕌  Point your phone toward Makkah"
-            android:textSize="14sp"
-            android:textColor="@color/gold"
-            android:gravity="center"
-            android:textStyle="bold"/>
-        <TextView android:id="@+id/tvQiblaDegrees"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Rotate to find the Qibla direction"
-            android:textSize="12sp"
-            android:textColor="#557DB88A"
-            android:gravity="center"
-            android:layout_marginTop="4dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/qibla_card_bg" android:orientation="vertical"
+        android:padding="16dp" android:gravity="center"
+        android:layout_marginStart="20dp" android:layout_marginEnd="20dp" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/tvQiblaStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🕌  Point your phone toward Makkah" android:textSize="14sp"
+            android:textColor="@color/gold" android:gravity="center" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvQiblaDegrees" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Locating your position…" android:textSize="12sp"
+            android:textColor="#557C5CFC" android:gravity="center" android:layout_marginTop="4dp"/>
     </LinearLayout>
-
-    <!-- Compass section -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
-
-        <RelativeLayout
-            android:layout_width="300dp"
-            android:layout_height="300dp">
-
-            <!-- Outer decorative ring -->
-            <View
-                android:layout_width="300dp"
-                android:layout_height="300dp"
-                android:background="@drawable/compass_outer_ring"
-                android:alpha="0.25"
-                android:layout_centerInParent="true"/>
-
-            <!-- Compass circle -->
-            <View
-                android:layout_width="250dp"
-                android:layout_height="250dp"
-                android:background="@drawable/compass_circle"
-                android:layout_centerInParent="true"/>
-
-            <!-- Cardinal directions -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="N" android:textSize="18sp" android:textStyle="bold"
-                android:textColor="@color/gold"
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:gravity="center" android:orientation="vertical">
+        <RelativeLayout android:layout_width="300dp" android:layout_height="300dp">
+            <View android:layout_width="300dp" android:layout_height="300dp"
+                android:background="@drawable/compass_outer_ring" android:alpha="0.35" android:layout_centerInParent="true"/>
+            <View android:layout_width="250dp" android:layout_height="250dp"
+                android:background="@drawable/compass_circle" android:layout_centerInParent="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="N" android:textSize="18sp" android:textStyle="bold" android:textColor="@color/gold"
                 android:layout_centerHorizontal="true" android:layout_marginTop="10dp"/>
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="S" android:textSize="16sp" android:textStyle="bold"
-                android:textColor="#44FFFFFF"
-                android:layout_centerHorizontal="true"
-                android:layout_alignParentBottom="true" android:layout_marginBottom="10dp"/>
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="E" android:textSize="16sp" android:textStyle="bold"
-                android:textColor="#44FFFFFF"
-                android:layout_centerVertical="true"
-                android:layout_alignParentEnd="true" android:layout_marginEnd="10dp"/>
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="W" android:textSize="16sp" android:textStyle="bold"
-                android:textColor="#44FFFFFF"
-                android:layout_centerVertical="true"
-                android:layout_marginStart="10dp"/>
-
-            <!-- Needle -->
-            <LinearLayout
-                android:id="@+id/compassNeedle"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:gravity="center"
-                android:orientation="vertical">
-                <View android:layout_width="5dp" android:layout_height="96dp"
-                    android:background="@color/gold"/>
-                <View android:layout_width="14dp" android:layout_height="14dp"
-                    android:background="@drawable/compass_circle"/>
-                <View android:layout_width="5dp" android:layout_height="72dp"
-                    android:background="#333D3D3D"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="S" android:textSize="16sp" android:textStyle="bold" android:textColor="#44FFFFFF"
+                android:layout_centerHorizontal="true" android:layout_alignParentBottom="true" android:layout_marginBottom="10dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="E" android:textSize="16sp" android:textStyle="bold" android:textColor="#44FFFFFF"
+                android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:layout_marginEnd="10dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="W" android:textSize="16sp" android:textStyle="bold" android:textColor="#44FFFFFF"
+                android:layout_centerVertical="true" android:layout_marginStart="10dp"/>
+            <LinearLayout android:id="@+id/compassNeedle"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:gravity="center" android:orientation="vertical">
+                <View android:layout_width="5dp" android:layout_height="96dp" android:background="@color/gold"/>
+                <View android:layout_width="14dp" android:layout_height="14dp" android:background="@drawable/compass_circle"/>
+                <View android:layout_width="5dp" android:layout_height="72dp" android:background="#333D3D3D"/>
             </LinearLayout>
-
-            <!-- Kaaba icon -->
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="🕋"
-                android:textSize="30sp"
-                android:layout_centerInParent="true"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🕋" android:textSize="30sp" android:layout_centerInParent="true"/>
         </RelativeLayout>
-
-        <!-- Degree readout -->
-        <TextView
-            android:id="@+id/tvCompassDegree"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="0°"
-            android:textSize="40sp"
-            android:textStyle="bold"
-            android:textColor="@color/gold"
-            android:layout_marginTop="20dp"/>
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="CURRENT HEADING"
-            android:textSize="10sp"
-            android:textColor="#447DB88A"
-            android:letterSpacing="0.12"
-            android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/tvCompassDegree" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="0°" android:textSize="40sp" android:textStyle="bold"
+            android:textColor="@color/gold" android:layout_marginTop="20dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CURRENT HEADING" android:textSize="10sp"
+            android:textColor="#447C5CFC" android:letterSpacing="0.12" android:layout_marginTop="4dp"/>
     </LinearLayout>
-
-    <!-- Bottom Kaaba info card -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:background="@drawable/qibla_card_bg"
-        android:orientation="horizontal"
-        android:padding="20dp"
-        android:gravity="center_vertical"
-        android:layout_margin="20dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/qibla_card_bg" android:orientation="horizontal"
+        android:padding="20dp" android:gravity="center_vertical" android:layout_margin="20dp">
         <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:text="🕋" android:textSize="28sp" android:layout_marginEnd="14dp"/>
         <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
             android:layout_weight="1" android:orientation="vertical">
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                android:text="Al-Masjid Al-Haram"
-                android:textSize="14sp" android:textStyle="bold" android:textColor="@color/gold"/>
+                android:text="Al-Masjid Al-Haram" android:textSize="14sp" android:textStyle="bold" android:textColor="@color/gold"/>
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                 android:text="Makkah Al-Mukarramah • 21.42°N 39.83°E"
-                android:textSize="11sp" android:textColor="#557DB88A" android:layout_marginTop="2dp"/>
+                android:textSize="11sp" android:textColor="#557C5CFC" android:layout_marginTop="2dp"/>
         </LinearLayout>
     </LinearLayout>
-
 </LinearLayout>

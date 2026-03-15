@@ -16,7 +16,7 @@
 
     <style name="PrimaryButton" parent="Widget.MaterialComponents.Button">
         <item name="android:background">@drawable/btn_primary</item>
-        <item name="android:textColor">@color/bg_main</item>
+        <item name="android:textColor">@color/white</item>
         <item name="android:textSize">15sp</item>
         <item name="android:textStyle">bold</item>
         <item name="android:paddingTop">16dp</item>

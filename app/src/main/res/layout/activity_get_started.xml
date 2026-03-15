@@ -1,191 +1,108 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="@color/bg_main">
-
-    <!-- Hero header -->
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="280dp"
-        android:background="@drawable/header_bg"
-        android:orientation="vertical"
-        android:gravity="center"
-        android:paddingStart="36dp"
-        android:paddingEnd="36dp"
-        android:paddingTop="48dp"
-        android:paddingBottom="36dp">
-
-        <FrameLayout
-            android:layout_width="100dp"
-            android:layout_height="100dp"
-            android:layout_marginBottom="18dp">
-            <View
-                android:layout_width="100dp"
-                android:layout_height="100dp"
-                android:background="@drawable/onboard_icon_bg"/>
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:text="☪"
-                android:textSize="52sp"
-                android:gravity="center"/>
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="280dp"
+        android:background="@drawable/header_bg" android:orientation="vertical"
+        android:gravity="center" android:paddingStart="36dp" android:paddingEnd="36dp"
+        android:paddingTop="48dp" android:paddingBottom="36dp">
+        <FrameLayout android:layout_width="100dp" android:layout_height="100dp" android:layout_marginBottom="18dp">
+            <View android:layout_width="100dp" android:layout_height="100dp" android:background="@drawable/onboard_icon_bg"/>
+            <TextView android:layout_width="match_parent" android:layout_height="match_parent"
+                android:text="☪" android:textSize="52sp" android:gravity="center"/>
         </FrameLayout>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Welcome to ImanMeter"
-            android:textSize="22sp"
-            android:textStyle="bold"
-            android:textColor="#FFFFFF"
-            android:gravity="center"
-            android:letterSpacing="0.02"/>
-
-        <View
-            android:layout_width="40dp"
-            android:layout_height="2dp"
-            android:background="@color/gold"
-            android:layout_marginTop="10dp"
-            android:layout_marginBottom="10dp"/>
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Welcome to ImanMeter" android:textSize="22sp" android:textStyle="bold"
+            android:textColor="#FFFFFF" android:gravity="center" android:letterSpacing="0.02"/>
+        <View android:layout_width="40dp" android:layout_height="2dp"
+            android:background="@color/gold" android:layout_marginTop="10dp" android:layout_marginBottom="10dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
             android:text="Your complete Islamic lifestyle companion"
-            android:textSize="13sp"
-            android:textColor="#667DB88A"
-            android:gravity="center"/>
+            android:textSize="13sp" android:textColor="#667C5CFC" android:gravity="center"/>
     </LinearLayout>
-
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:padding="20dp"
-        android:clipToPadding="false">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical">
-
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:padding="20dp" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
             <LinearLayout android:id="@+id/card1"
                 android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:background="@drawable/card_bg"
-                android:orientation="horizontal" android:gravity="center_vertical"
-                android:padding="18dp" android:layout_marginBottom="12dp">
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="18dp" android:layout_marginBottom="12dp">
                 <FrameLayout android:layout_width="52dp" android:layout_height="52dp">
-                    <View android:layout_width="52dp" android:layout_height="52dp"
-                        android:background="@drawable/feature_icon_bg_green"/>
-                    <TextView android:layout_width="match_parent" android:layout_height="match_parent"
-                        android:text="🕌" android:textSize="26sp" android:gravity="center"/>
+                    <View android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/feature_icon_bg_green"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="🕌" android:textSize="26sp" android:gravity="center"/>
                 </FrameLayout>
                 <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
                     android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="16dp">
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Track All 5 Prayers"
-                        android:textSize="14sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                        android:text="Track All 5 Prayers" android:textSize="14sp" android:textStyle="bold" android:textColor="@color/primary"/>
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                         android:text="Log your Namaz with a single tap every day"
-                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp"
-                        android:lineSpacingMultiplier="1.4"/>
+                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp" android:lineSpacingMultiplier="1.4"/>
                 </LinearLayout>
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
             </LinearLayout>
-
             <LinearLayout android:id="@+id/card2"
                 android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:background="@drawable/card_bg"
-                android:orientation="horizontal" android:gravity="center_vertical"
-                android:padding="18dp" android:layout_marginBottom="12dp">
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="18dp" android:layout_marginBottom="12dp">
                 <FrameLayout android:layout_width="52dp" android:layout_height="52dp">
-                    <View android:layout_width="52dp" android:layout_height="52dp"
-                        android:background="@drawable/feature_icon_bg_gold"/>
-                    <TextView android:layout_width="match_parent" android:layout_height="match_parent"
-                        android:text="📿" android:textSize="26sp" android:gravity="center"/>
+                    <View android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/feature_icon_bg_gold"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="📿" android:textSize="26sp" android:gravity="center"/>
                 </FrameLayout>
                 <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
                     android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="16dp">
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Digital Tasbeeh Counter"
-                        android:textSize="14sp" android:textStyle="bold" android:textColor="@color/gold"/>
+                        android:text="Digital Tasbeeh Counter" android:textSize="14sp" android:textStyle="bold" android:textColor="@color/gold"/>
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                         android:text="Count your Dhikr with haptic feedback"
-                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp"
-                        android:lineSpacingMultiplier="1.4"/>
+                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp" android:lineSpacingMultiplier="1.4"/>
                 </LinearLayout>
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
             </LinearLayout>
-
             <LinearLayout android:id="@+id/card3"
                 android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:background="@drawable/card_bg"
-                android:orientation="horizontal" android:gravity="center_vertical"
-                android:padding="18dp" android:layout_marginBottom="12dp">
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="18dp" android:layout_marginBottom="12dp">
                 <FrameLayout android:layout_width="52dp" android:layout_height="52dp">
-                    <View android:layout_width="52dp" android:layout_height="52dp"
-                        android:background="@drawable/feature_icon_bg_green"/>
-                    <TextView android:layout_width="match_parent" android:layout_height="match_parent"
-                        android:text="🧭" android:textSize="26sp" android:gravity="center"/>
+                    <View android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/feature_icon_bg_green"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="🧭" android:textSize="26sp" android:gravity="center"/>
                 </FrameLayout>
                 <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
                     android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="16dp">
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Qibla Direction Finder"
-                        android:textSize="14sp" android:textStyle="bold" android:textColor="@color/primary"/>
+                        android:text="Qibla Direction Finder" android:textSize="14sp" android:textStyle="bold" android:textColor="@color/primary"/>
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                         android:text="Animated compass always pointing to Makkah"
-                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp"
-                        android:lineSpacingMultiplier="1.4"/>
+                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp" android:lineSpacingMultiplier="1.4"/>
                 </LinearLayout>
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
             </LinearLayout>
-
             <LinearLayout android:id="@+id/card4"
                 android:layout_width="match_parent" android:layout_height="wrap_content"
-                android:background="@drawable/card_bg"
-                android:orientation="horizontal" android:gravity="center_vertical"
-                android:padding="18dp" android:layout_marginBottom="12dp">
+                android:background="@drawable/card_bg" android:orientation="horizontal"
+                android:gravity="center_vertical" android:padding="18dp" android:layout_marginBottom="12dp">
                 <FrameLayout android:layout_width="52dp" android:layout_height="52dp">
-                    <View android:layout_width="52dp" android:layout_height="52dp"
-                        android:background="@drawable/feature_icon_bg_gold"/>
-                    <TextView android:layout_width="match_parent" android:layout_height="match_parent"
-                        android:text="🗓️" android:textSize="26sp" android:gravity="center"/>
+                    <View android:layout_width="52dp" android:layout_height="52dp" android:background="@drawable/feature_icon_bg_gold"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:text="🗓️" android:textSize="26sp" android:gravity="center"/>
                 </FrameLayout>
                 <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
                     android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="16dp">
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                        android:text="Islamic Calendar"
-                        android:textSize="14sp" android:textStyle="bold" android:textColor="@color/gold"/>
+                        android:text="Islamic Calendar" android:textSize="14sp" android:textStyle="bold" android:textColor="@color/gold"/>
                     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                         android:text="Hijri dates &amp; key Islamic events at a glance"
-                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp"
-                        android:lineSpacingMultiplier="1.4"/>
+                        android:textSize="12sp" android:textColor="@color/text_hint" android:layout_marginTop="3dp" android:lineSpacingMultiplier="1.4"/>
                 </LinearLayout>
-                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
-                    android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textSize="20sp" android:textColor="@color/text_dim"/>
             </LinearLayout>
-
         </LinearLayout>
     </ScrollView>
-
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:padding="24dp"
-        android:paddingBottom="32dp">
-        <Button
-            android:id="@+id/btnGetStarted"
-            android:layout_width="match_parent"
-            android:layout_height="58dp"
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="24dp" android:paddingBottom="32dp">
+        <Button android:id="@+id/btnGetStarted"
+            android:layout_width="match_parent" android:layout_height="58dp"
             android:text="BEGIN YOUR JOURNEY  →"
-            android:textColor="@color/bg_main"
-            android:letterSpacing="0.08"
+            android:textColor="@color/white" android:letterSpacing="0.08"
             style="@style/PrimaryButton"/>
     </LinearLayout>
 </LinearLayout>
